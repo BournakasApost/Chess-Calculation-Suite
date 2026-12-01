@@ -7043,6 +7043,210 @@ window.NORMAL_TACTICS = [
         fen: '3n1k2/p5b1/1p3rp1/2pQp2p/P1B5/1Pq4P/5P2/4RK2 w - - 0 1',
         solution: ['Qxd8#'] 
     },
+    {
+        id: 'tactic_1009',
+        rating: 710,
+        theme: 'Mate in 1',
+        fen: '8/8/7q/5K1k/8/8/5BPp/8 w - - 0 1',
+        solution: ['g4#'] 
+    },
+    {
+        id: 'tactic_1010',
+        rating: 700,
+        theme: 'Mate in 1',
+        fen: '8/1K6/5B1b/k4p2/p1P3q1/8/8/8 w - - 0 1',
+        solution: ['Bc3#'] 
+    },
+    {
+        id: 'tactic_1011',
+        rating: 710,
+        theme: 'Mate in 1',
+        fen: '8/8/5N2/P3p1R1/3p4/7k/7P/qn5K w - - 0 1',
+        solution: ['Rh5#'] 
+    },
+    {
+        id: 'tactic_1012',
+        rating: 680,
+        theme: 'Mate in 1',
+        fen: 'q5r1/8/8/8/8/8/5K1k/1Q6 w - - 0 1',
+        solution: ['Qh7#'] 
+    },
+    {
+        id: 'tactic_1013',
+        rating: 700,
+        theme: 'Mate in 1',
+        fen: '8/8/8/3N1p2/3pkP2/6p1/3K2P1/3B4 w - - 0 1',
+        solution: ['Bf3#'] 
+    },
+    {
+        id: 'tactic_1014',
+        rating: 730,
+        theme: 'Mate in 1',
+        fen: '8/2p5/Q7/1r3Pp1/1Pk5/2P5/2K5/6q1 w - - 0 1',
+        solution: ['Qa2#'] 
+    },
+    {
+        id: 'tactic_1015',
+        rating: 690,
+        theme: 'Mate in 1',
+        fen: '6q1/7R/8/4KBk1/1p4p1/1P5P/3P4/8 w - - 0 1',
+        solution: ['h4#'] 
+    },
+    {
+        id: 'tactic_1016',
+        rating: 740,
+        theme: 'Mate in 1',
+        fen: '3k4/1p3K2/1P6/5B2/4R3/2P5/8/4q3 w - - 0 1',
+        solution: ['Rd4#'] 
+    },
+    {
+        id: 'tactic_1017',
+        rating: 760,
+        theme: 'Mate in 1',
+        fen: '8/8/7q/4N3/1K1k4/2N5/8/4R3 w - - 0 1',
+        solution: ['Re4#'] 
+    },
+    {
+        id: 'tactic_1018',
+        rating: 680,
+        theme: 'Mate in 1',
+        fen: '8/1p1N4/q2p4/4R3/P1p2k2/2P4P/4P1K1/8 w - - 0 1',
+        solution: ['e3#'] 
+    },
+    {
+        id: 'tactic_1019',
+        rating: 720,
+        theme: 'Mate in 1',
+        fen: '8/5p2/B3p3/B3R3/8/6q1/1K6/3k4 w - - 0 1',
+        solution: ['Be2#'] 
+    },
+    {
+        id: 'tactic_1020',
+        rating: 760,
+        theme: 'Mate in 1',
+        fen: '1b6/2P5/k3q3/2B5/K7/8/6B1/8 w - - 0 1',
+        solution: ['cxb8=N#'] 
+    },
+    {
+        id: 'tactic_1021',
+        rating: 2740,
+        theme: 'Composition: Mate in 2',
+        fen: '8/5K2/3p1R2/1n2k3/8/3P4/8/6Q1 w - - 0 1',
+        solution: ['Qb6','d5','Qe3#'] 
+    },
+    {
+        id: 'tactic_1023',
+        rating: 800,
+        theme: 'Mate in 1',
+        fen: '3r1rk1/pb2R1pp/1pq2n2/2p2pQ1/N1P5/1P3pP1/PB3P1P/3R2K1 w - - 8 22',
+        solution: ['Qxg7#'] 
+    },
+    {
+        id: 'tactic_1024',
+        rating: 790,
+        theme: 'Mate in 1',
+        fen: 'r2q1rk1/pp1bn1p1/1n2p3/4PpNQ/2PP4/P3B3/6PP/R4RK1 w - f6 0 20',
+        solution: ['Qh7#'] 
+    },
+    {
+        id: 'tactic_1025',
+        rating: 820,
+        theme: 'Mate in 1',
+        fen: '5rk1/pp4p1/4bq1p/3pN3/8/3Q4/PP4PP/1BR3K1 w - - 5 21',
+        solution: ['5rk1/pp4p1/4bq1p/3pN3/8/3Q4/PP4PP/1BR3K1 w - - 5 21'] 
+    },
+    {
+        id: 'tactic_1026',
+        rating: 750,
+        theme: 'Mate in 1',
+        fen: 'k7/4Rp2/NP4b1/8/1K6/P6p/8/3r4 w - - 3 42',
+        solution: ['Ra7#'] 
+    },
+    {
+        id: 'tactic_1027',
+        rating: 880,
+        theme: 'Mate in 1',
+        fen: '8/6Qp/4R3/5k2/8/6Pq/PP1r3P/6K1 w - - 0 38',
+        solution: ['Re5#'] 
+    },
+    {
+        id: 'tactic_1028',
+        rating: 760,
+        theme: 'Mate in 1',
+        fen: '7k/5p2/5PRp/1p1Q4/1P6/2P2P2/1r3q1P/7K b - - 0 38',
+        solution: ['Qxh2#'] 
+    },
+    {
+        id: 'tactic_1029',
+        rating: 940,
+        theme: 'Equalizing',
+        fen: '8/3kpp2/3p1n2/8/8/8/P2KPQ1P/6Nb b - - 0 24',
+        solution: ['Ne4+'] 
+    },
+    {
+        id: 'tactic_1030',
+        rating: 950,
+        theme: 'Equalizing',
+        fen: '2r5/pp4p1/2n5/3R1kr1/2P5/P7/1PP5/2K3R1 b - - 5 28',
+        solution: ['Ne5'] 
+    },
+    {
+        id: 'tactic_1031',
+        rating: 960,
+        theme: 'Annihilation of Defense',
+        fen: '6k1/p1p1r1p1/1p5q/5pN1/7Q/2P2PRK/P3r3/6R1 b - - 1 31',
+        solution: ['Rh2+','Kxh2','Qxh4+'] 
+    },
+    {
+        id: 'tactic_1031',
+        rating: 1090,
+        theme: 'Zwischenzug',
+        fen: '8/Q3r1k1/1p3qp1/3pN2p/1P1P4/P6b/5PP1/2R3K1 w - - 0 30',
+        solution: ['Rc7'] 
+    },
+    {
+        id: 'tactic_1032',
+        rating: 940,
+        theme: 'Double Attack',
+        fen: 'r2bQ1nr/6pp/p2p1p1k/2p5/2Bp3q/5bN1/PPP2P1P/4RRK1 w - - 9 25',
+        solution: ['Nf5+'] 
+    },
+    {
+        id: 'tactic_1033',
+        rating: 1210,
+        theme: 'Double Attack',
+        fen: 'r3r1k1/pppq1ppp/8/8/1Q4n1/7P/PPP2PP1/RNB1R1K1 b - - 0 1',
+        solution: ['Qd6'] 
+    },
+    {
+        id: 'tactic_1034',
+        rating: 1170,
+        theme: 'Deflection/Decoy',
+        fen: 'r4knr/pp2pp1p/3p2pb/q1pP4/Q2nP1b1/2P3P1/PP1N1P1P/R1B1KBNR w - - 1 2',
+        solution: [''] 
+    },
+    {
+        id: 'tactic_1035',
+        rating: 1040,
+        theme: 'Annihilation of Defense',
+        fen: '3r2k1/6pp/p1R1P3/P2p4/3P4/1B3Pq1/1P3QPr/6K1 b - - 0 1',
+        solution: ['Rh1+'] 
+    },
+    {
+        id: 'tactic_1036',
+        rating: 1480,
+        theme: 'Deflection/Decoy',
+        fen: '2rr2k1/1b4p1/7p/p4p2/5b2/2qB4/P1Q3PP/3RR1K1 w - - 0 1',
+        solution: ['Bc4+','Qxc4','Rxd8+'] 
+    },
+    {
+        id: 'tactic_1037',
+        rating: 1320,
+        theme: 'Deflection/Decoy',
+        fen: '2k4r/1p3p2/1Qbqp2p/4R1p1/P7/1P2R3/2P2PPP/3r1BK1 b - - 0 1',
+        solution: ['Rxf1+','Kxf1','Bxg2+'] 
+    },
+    
  
 
 
